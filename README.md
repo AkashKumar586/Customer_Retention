@@ -4,7 +4,7 @@
 
 Customer Churn & Retention Analysis is an end-to-end Data Analytics project that focuses on understanding customer behavior, identifying churn patterns, and analyzing factors responsible for customer attrition.
 
-This project uses **Python, SQL, and Tableau** to perform data cleaning, exploratory data analysis, feature engineering, business analysis, and interactive dashboard visualization.
+This project uses **Python, SQLto perform data cleaning, exploratory data analysis, feature engineering, business analysis, and interactive dashboard visualization.
 
 The main objective is to identify customers at risk of leaving, understand the reasons behind churn, analyze revenue exposure, and provide actionable business recommendations to improve customer retention.
 
@@ -29,7 +29,6 @@ The main objective is to identify customers at risk of leaving, understand the r
 | Pandas | Data Cleaning and Manipulation |
 | Jupyter Notebook | EDA and Feature Engineering |
 | SQL | Business Analysis and KPI Calculation |
-| Tableau | Interactive Dashboard |
 | CSV | Dataset Storage |
 
 ## 📂 Project Structure
